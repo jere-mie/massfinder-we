@@ -162,6 +162,7 @@ export interface Intention {
  */
 export interface MassIntention {
   church_id: string; // ID of the church (e.g., "holy-trinity-windsor")
+  location?: string; // Optional off-site Mass location, such as a residence
   date: string; // YYYY-MM-DD
   time: string; // HHMM 24-hour format
   intentions: Intention[];
