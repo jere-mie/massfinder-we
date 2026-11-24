@@ -296,11 +296,11 @@ function formatDateDisplay(dateStr: string) {
         <p class="text-sm text-gray-600 mb-4">Intentions extracted from recent bulletins for this parish.</p>
 
         <div class="space-y-4">
-          {[...intentions].sort((a, b) => (a.date === b.date ? a.time.localeCompare(b.time) : a.date.localeCompare(b.date))).map((mass) => (
+          {[...intentions].sort((a, b) => (a.date === b.date ? (a.time ?? '').localeCompare(b.time ?? '') : a.date.localeCompare(b.date))).map((mass) => (
             <div class="border-b border-gray-100 pb-3">
               <div class="flex justify-between items-center">
                 <div class="text-sm font-medium text-gray-800">{formatDateDisplay(mass.date)}</div>
-                <div class="text-sm text-gray-600">{formatTime(mass.time)}</div>
+                <div class="text-sm text-gray-600">{mass.time ? formatTime(mass.time) : 'Time not listed'}</div>
               </div>
               <ul class="mt-2 space-y-1">
                 {mass.intentions.map((it) => (

@@ -164,7 +164,7 @@ export interface MassIntention {
   church_id: string; // ID of the church (e.g., "holy-trinity-windsor")
   location?: string; // Optional off-site Mass location, such as a residence
   date: string; // YYYY-MM-DD
-  time: string; // HHMM 24-hour format
+  time: string | null; // HHMM 24-hour format, or null when the bulletin omits the time
   intentions: Intention[];
   source_bulletin_link: string;
   extracted_at: string; // ISO timestamp

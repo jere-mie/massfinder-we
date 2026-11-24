@@ -37,7 +37,7 @@ interface FlatIntention {
   churchId: string;
   churchName: string;
   date: string;
-  time: string;
+  time: string | null;
   intentionFor: string;
   intentionBy: string | null;
   isPast: boolean;
@@ -174,7 +174,7 @@ export function IntentionsView() {
       const dateA = new Date(a.date).getTime();
       const dateB = new Date(b.date).getTime();
       if (dateA !== dateB) return dateA - dateB;
-      return a.time.localeCompare(b.time);
+      return (a.time ?? '').localeCompare(b.time ?? '');
     });
 
     return flat;
@@ -381,7 +381,7 @@ export function IntentionsView() {
                   >
                     <td className="px-4 py-3 whitespace-nowrap text-sm text-gray-900">
                       <div>{formatDate(item.date)}</div>
-                      <div className="text-gray-500">{formatTime(item.time)}</div>
+                      <div className="text-gray-500">{item.time ? formatTime(item.time) : 'Time not listed'}</div>
                     </td>
                     <td className="px-4 py-3 whitespace-nowrap text-sm text-gray-700">
                       <a
