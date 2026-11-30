@@ -45757,5 +45757,1644 @@
         ],
         "source_bulletin_link": "https://files.ecatholic.com/30786/documents/2026/3/WLSC%20Weekly%20Bulletin%20March%2015%202026-2.pdf?t=1773410957000",
         "extracted_at": "2026-11-24T16:30:00-05:00"
+    },
+    {
+        "church_id": "st-anthony-of-padua-harrow",
+        "date": "2026-12-01",
+        "time": "1800",
+        "intentions": [
+            {
+                "for": "Lucy Liberato",
+                "by": "Domingos & Teresa Pereira"
+            },
+            {
+                "for": "Joe Liberato",
+                "by": "Joe & Fern Nascimento"
+            },
+            {
+                "for": "Val Ferreira",
+                "by": "Eduardo Teves"
+            },
+            {
+                "for": "Norberto Cacilhas",
+                "by": "Carlos & Maria Costa"
+            },
+            {
+                "for": "Louise & Mary",
+                "by": "Susan Matthews"
+            },
+            {
+                "for": "Antonio Faria Pereira",
+                "by": "Domingos & Teresa Pereira"
+            }
+        ],
+        "source_bulletin_link": "https://www.ahcfop.ca/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "st-john-the-baptist-amherstburg",
+        "date": "2026-12-02",
+        "time": "0900",
+        "intentions": [
+            {
+                "for": "Fortunata Vacilotto",
+                "by": "AHCFOP"
+            },
+            {
+                "for": "Catherine Taylor",
+                "by": "AHCFOP"
+            },
+            {
+                "for": "James Bastien",
+                "by": "The Family"
+            },
+            {
+                "for": "Marilyn Goggin",
+                "by": "Laura Vitella"
+            },
+            {
+                "for": "Richard Loiselle",
+                "by": "Joe & Marie Ann VanDenSteene"
+            },
+            {
+                "for": "Intentions of Fr. Ryan & Fr. Boutette",
+                "by": "Charles & Carol McLean"
+            }
+        ],
+        "source_bulletin_link": "https://www.ahcfop.ca/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "st-anthony-of-padua-harrow",
+        "date": "2026-12-03",
+        "time": "0900",
+        "intentions": [
+            {
+                "for": "Sizaltina de Abreu",
+                "by": "Daughter Maria"
+            },
+            {
+                "for": "Bill Bonyai",
+                "by": "Helen Bonyai"
+            },
+            {
+                "for": "Margaret Bauer",
+                "by": "Helen Bonyai"
+            },
+            {
+                "for": "Lucy Liberato",
+                "by": "Gabriela Soares"
+            },
+            {
+                "for": "Joe Liberato",
+                "by": "Eugenia Pedro"
+            },
+            {
+                "for": "Val Ferreira",
+                "by": "Antonio Lourenco"
+            }
+        ],
+        "source_bulletin_link": "https://www.ahcfop.ca/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "st-john-the-baptist-amherstburg",
+        "date": "2026-12-04",
+        "time": "0900",
+        "intentions": [
+            {
+                "for": "Intentions of Dave & Nancy Fox",
+                "by": ""
+            },
+            {
+                "for": "Guido Danese",
+                "by": "The Family"
+            },
+            {
+                "for": "Rosalie DiCarlo",
+                "by": "AHCFOP"
+            },
+            {
+                "for": "Wayne Colautti",
+                "by": "Al & Kathy Gomes"
+            },
+            {
+                "for": "Gregorio & Eduvigis Llorca",
+                "by": "The Ascuncion Family"
+            },
+            {
+                "for": "Edgar Morrison",
+                "by": "Gina Morrison"
+            },
+            {
+                "for": "Dominico Gabales Jr.",
+                "by": "Gina Morrison"
+            }
+        ],
+        "source_bulletin_link": "https://www.ahcfop.ca/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "st-john-the-baptist-amherstburg",
+        "date": "2026-12-05",
+        "time": "0630",
+        "intentions": [
+            {
+                "for": "Paul Whittall",
+                "by": "The Family"
+            },
+            {
+                "for": "Souls in Purgatory",
+                "by": "A Parishioner"
+            },
+            {
+                "for": "Frank Federico",
+                "by": "Betty Federico & Family"
+            },
+            {
+                "for": "Antonietta Esposito",
+                "by": "The Donehue Family"
+            },
+            {
+                "for": "Gregorio Llorca",
+                "by": "Llorca & Ascuncion Families"
+            },
+            {
+                "for": "Intentions of Joseph Menna",
+                "by": "Evelyn"
+            }
+        ],
+        "source_bulletin_link": "https://www.ahcfop.ca/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "holy-name-of-jesus-essex",
+        "date": "2026-11-30",
+        "time": "1745",
+        "intentions": [
+            {
+                "for": "Jose Fernandes",
+                "by": "Family"
+            },
+            {
+                "for": "Madeline Market",
+                "by": "Bill & Kathy Market"
+            },
+            {
+                "for": "Terry Crawley",
+                "by": "Doug & Tam Doey"
+            },
+            {
+                "for": "Walter Sawicki",
+                "by": "Janina Lenkiewicz & Family"
+            }
+        ],
+        "source_bulletin_link": "https://5q3p4a.sites.ecatholic.com/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "st-clement-mcgregor",
+        "date": "2026-12-01",
+        "time": "1900",
+        "intentions": [
+            {
+                "for": "Intentions of Bishops Fabbro & Miehm",
+                "by": "Family of Parishes"
+            },
+            {
+                "for": "John Martin",
+                "by": "Family"
+            },
+            {
+                "for": "Theresa Lori",
+                "by": "Lynne Martin"
+            },
+            {
+                "for": "Noel Meloche",
+                "by": "Family"
+            }
+        ],
+        "source_bulletin_link": "https://5q3p4a.sites.ecatholic.com/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "st-john-the-evangelist-woodslee",
+        "date": "2026-12-02",
+        "time": "0930",
+        "intentions": [
+            {
+                "for": "Jim Blain (1A)",
+                "by": "Fuerth Family"
+            },
+            {
+                "for": "Leo Blaise",
+                "by": "Suzanne Bouchard"
+            },
+            {
+                "for": "Doug Lauzon",
+                "by": "Suzanne Bouchard"
+            },
+            {
+                "for": "Emilia Chevalier",
+                "by": "Jim & Rosemary Bradt"
+            },
+            {
+                "for": "Lou Mullins",
+                "by": "Brian & Wendy Cunningham"
+            },
+            {
+                "for": "Ted & Thomas Murawski",
+                "by": "Family"
+            }
+        ],
+        "source_bulletin_link": "https://5q3p4a.sites.ecatholic.com/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "st-marys-maidstone",
+        "date": "2026-12-03",
+        "time": "0930",
+        "intentions": [
+            {
+                "for": "Gerry Lavin",
+                "by": "Agnes"
+            },
+            {
+                "for": "Dorothy Vermuelen",
+                "by": "Rose Jobin"
+            },
+            {
+                "for": "Elaine Deehan",
+                "by": "Rose Jobin"
+            },
+            {
+                "for": "Lisa Kampf",
+                "by": "Mary Watson"
+            },
+            {
+                "for": "Ted Murawski",
+                "by": "John & Diane Beausoleil"
+            },
+            {
+                "for": "December Family Members of Tom & Charlotte Renaud",
+                "by": "Family"
+            }
+        ],
+        "source_bulletin_link": "https://5q3p4a.sites.ecatholic.com/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "holy-name-of-jesus-essex",
+        "date": "2026-12-04",
+        "time": "0945",
+        "intentions": [
+            {
+                "for": "Intentions of the Lavin Family",
+                "by": "Joanne"
+            },
+            {
+                "for": "Sam Pailey",
+                "by": "Bill & Kathy Market"
+            },
+            {
+                "for": "Leonard & Audrey O’Neil",
+                "by": "Richard Noel"
+            },
+            {
+                "for": "Joseph Catherine Aubert",
+                "by": "Marcel & Carol Barette"
+            },
+            {
+                "for": "Richard Krieger",
+                "by": "Bill & Kathy Market"
+            },
+            {
+                "for": "Janine Fuerth",
+                "by": "Bill & Kathy Market"
+            }
+        ],
+        "source_bulletin_link": "https://5q3p4a.sites.ecatholic.com/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "holy-name-of-jesus-essex",
+        "date": "2026-12-05",
+        "time": "0830",
+        "intentions": [
+            {
+                "for": "Intentions of Bill & Kathy Market",
+                "by": "Mike & Lynn Cincurak"
+            },
+            {
+                "for": "Tammy Sagaert",
+                "by": "McCreary Family"
+            },
+            {
+                "for": "George Bodnar",
+                "by": "Ed & Marg"
+            },
+            {
+                "for": "Chuck McManus",
+                "by": "Marilyn"
+            },
+            {
+                "for": "Jim & Kimberly Market",
+                "by": "Mike & Lynn Cincurak"
+            },
+            {
+                "for": "Audrey O’Neil",
+                "by": "Family"
+            }
+        ],
+        "source_bulletin_link": "https://5q3p4a.sites.ecatholic.com/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "corpus-christi-windsor",
+        "date": "2026-11-30",
+        "time": "0730",
+        "intentions": [
+            {
+                "for": "Mark Polewski",
+                "by": "Steve Polewski"
+            },
+            {
+                "for": "Intentions of Rosemary & Gerry Marette",
+                "by": "Florence LeFaive"
+            },
+            {
+                "for": "John & Madeline Haslam",
+                "by": "Maureen Kowalski"
+            },
+            {
+                "for": "Efrain & Elsa Tejada, Nicolas Labelle & John Noade",
+                "by": "Family"
+            },
+            {
+                "for": "Mike Lapico Sr.",
+                "by": "Mike & Cathy Lapico"
+            },
+            {
+                "for": "Brian Giroux",
+                "by": "Larry & Cecilia Bannon"
+            }
+        ],
+        "source_bulletin_link": "https://ly42ja.sites.ecatholic.com/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "our-lady-of-mt-carmel-windsor",
+        "date": "2026-12-01",
+        "time": "1900",
+        "intentions": [
+            {
+                "for": "Guerrino & Maria Cossarini",
+                "by": "Bruna Vince"
+            },
+            {
+                "for": "Kole Nikolli",
+                "by": "The Couteaux Family"
+            },
+            {
+                "for": "Gord Lapolme, Janice & Pat O’Brien",
+                "by": ""
+            },
+            {
+                "for": "Intentions of Craig O’Brien",
+                "by": "Oleksandra"
+            },
+            {
+                "for": "Louis Mariuz",
+                "by": "Family"
+            },
+            {
+                "for": "Pietro Pizzo & Leonardo & Antonia Piscunieri",
+                "by": "Josephine Zappa"
+            },
+            {
+                "for": "Souls in Purgatory",
+                "by": "D’Mello Family"
+            }
+        ],
+        "source_bulletin_link": "https://ly42ja.sites.ecatholic.com/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "corpus-christi-windsor",
+        "date": "2026-12-02",
+        "time": "0830",
+        "intentions": [
+            {
+                "for": "Rev. HM",
+                "by": "Doug & Monique Reaume"
+            },
+            {
+                "for": "Special Intention",
+                "by": "Sue Dent"
+            },
+            {
+                "for": "Marc Fortier",
+                "by": "Son, Robert"
+            },
+            {
+                "for": "Alida Sorgi",
+                "by": "Josie Fregonese"
+            },
+            {
+                "for": "Drucilla Roy",
+                "by": "Jo-Ann Sanderson"
+            },
+            {
+                "for": "Norman Riberdy",
+                "by": "G. & R. Marette"
+            }
+        ],
+        "source_bulletin_link": "https://ly42ja.sites.ecatholic.com/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "our-lady-of-mt-carmel-windsor",
+        "date": "2026-12-03",
+        "time": "0830",
+        "intentions": [
+            {
+                "for": "Anne St. Pierre",
+                "by": "Barry & Family"
+            },
+            {
+                "for": "Piacenta Polsinelli",
+                "by": "Mike & Linda Polsinelli"
+            },
+            {
+                "for": "Ernest & Angela Bezaire",
+                "by": "Joe Bezaire"
+            },
+            {
+                "for": "Anna & Luigi Salvi",
+                "by": "Family"
+            },
+            {
+                "for": "Dan Gyetvai",
+                "by": "Angie Gyetvai"
+            },
+            {
+                "for": "Lorne Kowalsky",
+                "by": "Sr. Linda Dube"
+            }
+        ],
+        "source_bulletin_link": "https://ly42ja.sites.ecatholic.com/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "corpus-christi-windsor",
+        "date": "2026-12-04",
+        "time": "0830",
+        "intentions": [
+            {
+                "for": "Gary Steer",
+                "by": "Mary Lou, Brent & Nancy"
+            },
+            {
+                "for": "Donna Godin (12th Ann.)",
+                "by": "Mary Beth, Jackie & Brad"
+            },
+            {
+                "for": "Jean Chenier",
+                "by": "Cathy Peltier"
+            },
+            {
+                "for": "Erie Woltz",
+                "by": "Margareta DiPiono"
+            },
+            {
+                "for": "Angela Dobias",
+                "by": "Teresa"
+            },
+            {
+                "for": "Geraldine Workentin",
+                "by": "Larry & Cecilia Bannon"
+            }
+        ],
+        "source_bulletin_link": "https://ly42ja.sites.ecatholic.com/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "our-lady-of-mt-carmel-windsor",
+        "date": "2026-12-05",
+        "time": "0830",
+        "intentions": [
+            {
+                "for": "Mark Polewski",
+                "by": "Steve Polewski"
+            },
+            {
+                "for": "Intentions of Kimberley Bowser",
+                "by": "Florence LeFaive"
+            },
+            {
+                "for": "Matthew Barrett",
+                "by": "Murray & Kitty"
+            },
+            {
+                "for": "Lorne & Paul Clarke",
+                "by": "Mom"
+            },
+            {
+                "for": "Intentions of Matthew & Crystal",
+                "by": "Mom & Dad"
+            },
+            {
+                "for": "Majel Barch",
+                "by": "Mike & Cathy Lapico"
+            }
+        ],
+        "source_bulletin_link": "https://ly42ja.sites.ecatholic.com/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "our-lady-of-perpetual-help-windsor",
+        "date": "2026-12-01",
+        "time": "1800",
+        "intentions": [
+            {
+                "for": "Celina Hogue",
+                "by": "Clark Hogue"
+            },
+            {
+                "for": "Larry Blain",
+                "by": "Wife Lynn"
+            },
+            {
+                "for": "Francesco & Erica Minnutiello & all deceased family members",
+                "by": "Giovanna & Enrico Pagliarella & Family"
+            },
+            {
+                "for": "Luigi & Settimia Cocco & all deceased family members",
+                "by": "Enrico & Giovanna & Family"
+            },
+            {
+                "for": "Saverio Olivito",
+                "by": "Family"
+            },
+            {
+                "for": "Sergio Pontoni",
+                "by": "Renata Pontoni"
+            }
+        ],
+        "source_bulletin_link": "https://www.olph.dionet.org/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "immaculate-heart-windsor",
+        "date": "2026-12-02",
+        "time": "1200",
+        "intentions": [
+            {
+                "for": "John Nabben",
+                "by": "Family"
+            },
+            {
+                "for": "Danuta Chemel",
+                "by": "Parishioner"
+            },
+            {
+                "for": "Elizabeth Chemel",
+                "by": "Chemel Family"
+            },
+            {
+                "for": "Joanna Kierwiet",
+                "by": "John & Jackie Nabben"
+            },
+            {
+                "for": "Richard Slama",
+                "by": "Nabben Family"
+            },
+            {
+                "for": "Mr. Lorenz Thiers",
+                "by": "Parishioner"
+            }
+        ],
+        "source_bulletin_link": "https://www.olph.dionet.org/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "our-lady-of-perpetual-help-windsor",
+        "date": "2026-12-03",
+        "time": "1800",
+        "intentions": [
+            {
+                "for": "Caridad Mckay, Rodrigo & Rufo Baldovino",
+                "by": "Mel Almeida & Family"
+            },
+            {
+                "for": "Mary Paterson",
+                "by": "Joe & Celeste Damaso"
+            },
+            {
+                "for": "Assunta Cardillo",
+                "by": "Benedetto & Antonia Cardillo"
+            },
+            {
+                "for": "Pasqualina DeBellis",
+                "by": "Josephine Macera"
+            },
+            {
+                "for": "Francesco & Maria Appollonio",
+                "by": "Enrico & Giovanna Pagliarella"
+            },
+            {
+                "for": "All Souls in Purgatory",
+                "by": "Enrico & Giovanna Pagliarella"
+            }
+        ],
+        "source_bulletin_link": "https://www.olph.dionet.org/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "immaculate-heart-windsor",
+        "date": "2026-12-04",
+        "time": "0800",
+        "intentions": [
+            {
+                "for": "In Thanksgiving",
+                "by": "Armand Enriquez"
+            },
+            {
+                "for": "Michael Hardstone",
+                "by": "Family"
+            },
+            {
+                "for": "Souls in Purgatory",
+                "by": "LTF"
+            },
+            {
+                "for": "Bevelyn Santor",
+                "by": "Parishioner"
+            },
+            {
+                "for": "Maria & Augustyn Herdzik",
+                "by": "Chemel Family"
+            },
+            {
+                "for": "Mr. & Mrs. Pugliese",
+                "by": "Parishioner"
+            }
+        ],
+        "source_bulletin_link": "https://www.olph.dionet.org/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "st-theresas-windsor",
+        "date": "2026-12-01",
+        "time": "1900",
+        "intentions": [
+            {
+                "for": "Joanna Matta (8th Ann.)",
+                "by": "Mary Matta"
+            },
+            {
+                "for": "Fr. Michael Hayes",
+                "by": "Teresa Khidir"
+            },
+            {
+                "for": "Irma Marie Hogan",
+                "by": "Teresa Khidir"
+            },
+            {
+                "for": "Jose Rodrigues",
+                "by": "Brother, Aurelio"
+            },
+            {
+                "for": "Antonio Rodrigues",
+                "by": "Brother, Aurelio"
+            },
+            {
+                "for": "Deceased Members of Crainich Family",
+                "by": "Lascak Family"
+            }
+        ],
+        "source_bulletin_link": "https://z253oa.sites.ecatholic.com/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "our-lady-of-guadalupe-windsor",
+        "date": "2026-12-02",
+        "time": "0930",
+        "intentions": [
+            {
+                "for": "Araceli Geli",
+                "by": "Asumen Family"
+            },
+            {
+                "for": "Anamaria Quintero",
+                "by": "Kerry & Anne Marie Brode"
+            },
+            {
+                "for": "Antonia Gerardi",
+                "by": "Tom & Mary Lou O’Brien"
+            },
+            {
+                "for": "Barbara Taylor",
+                "by": "Maureen Hagg"
+            },
+            {
+                "for": "Phillip Wilson",
+                "by": "Tom & Carolyn Farrer"
+            },
+            {
+                "for": "K.R. Bertram",
+                "by": ""
+            }
+        ],
+        "source_bulletin_link": "https://z253oa.sites.ecatholic.com/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "most-precious-blood-windsor",
+        "date": "2026-12-03",
+        "time": "0830",
+        "intentions": [
+            {
+                "for": "Ted Kowalski",
+                "by": "Wife, Mary"
+            },
+            {
+                "for": "Intentions of MPB CWL Members",
+                "by": ""
+            },
+            {
+                "for": "Intentions of Gilles Comtois",
+                "by": "Andy & Lucy Schmidt"
+            },
+            {
+                "for": "Intentions of Deacon Dan Lemire",
+                "by": "Andy & Lucy Schmidt"
+            },
+            {
+                "for": "Intentions of Mia Catalina Perez",
+                "by": "Family"
+            },
+            {
+                "for": "Intentions of Fr. Greg",
+                "by": "Andy & Lucy Schmidt"
+            }
+        ],
+        "source_bulletin_link": "https://z253oa.sites.ecatholic.com/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "most-precious-blood-windsor",
+        "date": "2026-12-04",
+        "time": "0830",
+        "intentions": [
+            {
+                "for": "Joaquin Bartolo",
+                "by": "Santos Family"
+            },
+            {
+                "for": "Frank Vadori",
+                "by": "Wife, Adeline & Family"
+            },
+            {
+                "for": "Philo Fernandes",
+                "by": "Sid Athavale"
+            },
+            {
+                "for": "In Memory of the Faithful Departed",
+                "by": "Joe & Bernadette MacLellan"
+            },
+            {
+                "for": "Intentions of Germaine Hames",
+                "by": ""
+            },
+            {
+                "for": "Intentions of Empire Communications Employees",
+                "by": "Sid Athavale"
+            }
+        ],
+        "source_bulletin_link": "https://z253oa.sites.ecatholic.com/bulletins",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "st-john-vianney-windsor",
+        "date": "2026-12-01",
+        "time": "0900",
+        "intentions": [
+            {
+                "for": "Father of All Human Kind",
+                "by": "Imam Parry"
+            },
+            {
+                "for": "Ernesto Cabagay (3rd Ann.)",
+                "by": "Lynn Cabagay & Family"
+            },
+            {
+                "for": "Mike Wengrzinski",
+                "by": "Rejeanne"
+            },
+            {
+                "for": "Claude Marceau",
+                "by": "Rejeanne"
+            },
+            {
+                "for": "Tricia Morneau",
+                "by": "The Morneau Family"
+            },
+            {
+                "for": "Luzviminda Lamug",
+                "by": "Family"
+            }
+        ],
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/032/",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "our-lady-of-the-atonement-windsor",
+        "date": "2026-12-02",
+        "time": "0915",
+        "intentions": [
+            {
+                "for": "Intentions of Violeta Stojanoski",
+                "by": ""
+            },
+            {
+                "for": "Intentions of Blagica Markovska",
+                "by": "Violeta Stojanoski"
+            },
+            {
+                "for": "Intentions of Gordana Dorinska",
+                "by": "Violeta Stojanoski"
+            },
+            {
+                "for": "Salvatore Di Giorgi",
+                "by": "wife, Maria & Family"
+            },
+            {
+                "for": "LeRoy Eid",
+                "by": "Joe Chibani"
+            },
+            {
+                "for": "Peter Fitzgerald",
+                "by": "wife, Barbara"
+            }
+        ],
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/032/",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "our-lady-of-the-atonement-windsor",
+        "date": "2026-12-03",
+        "time": "0845",
+        "intentions": [
+            {
+                "for": "Blessings for the Pastoral Team of EWCFOP",
+                "by": "Nina & Eric Exaltacion"
+            },
+            {
+                "for": "Intentions of Michael Glendon",
+                "by": "wife, Paula & Family"
+            },
+            {
+                "for": "In Thanksgiving for Blessings Received of Don, Maria & Christopher Cunnanan",
+                "by": "N & H Seney"
+            },
+            {
+                "for": "Souls in Purgatory",
+                "by": ""
+            },
+            {
+                "for": "Alberto Concepcion",
+                "by": "Dancel & Concepcion Families"
+            }
+        ],
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/032/",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "st-john-vianney-windsor",
+        "date": "2026-12-03",
+        "time": "0900",
+        "intentions": [
+            {
+                "for": "Intentions of Nada Ryan",
+                "by": "Sobocan Family"
+            },
+            {
+                "for": "Intentions of Mary Ann Vincent",
+                "by": "Sobocan Family"
+            },
+            {
+                "for": "Intentions of Francie Van Boorn",
+                "by": "Sobocan Family"
+            },
+            {
+                "for": "Eddy Manzocco",
+                "by": "Carla"
+            },
+            {
+                "for": "Elaine Garant",
+                "by": "Jack & Denise Morneau"
+            },
+            {
+                "for": "Kathy Nest",
+                "by": "Agnes Stefan"
+            }
+        ],
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/032/",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "our-lady-of-the-atonement-windsor",
+        "date": "2026-12-04",
+        "time": "0900",
+        "intentions": [
+            {
+                "for": "Intentions of Eric & Nina Exaltacion",
+                "by": ""
+            },
+            {
+                "for": "Don Kearns",
+                "by": "wife, Bonita"
+            },
+            {
+                "for": "Gene & Gerry Dalton",
+                "by": "Dan & Joan Soulliere"
+            },
+            {
+                "for": "Leo & Dorothy Soulliere",
+                "by": "Dan & Joan Soulliere"
+            },
+            {
+                "for": "Giacomo Trotti",
+                "by": "His Family"
+            },
+            {
+                "for": "Souls in Purgatory",
+                "by": "Susan, Cecilia, Lina & Jun"
+            }
+        ],
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/032/",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "ste-anne-tecumseh",
+        "date": "2026-11-30",
+        "time": "0830",
+        "intentions": [
+            {
+                "for": "Vito Marchese",
+                "by": "The family"
+            },
+            {
+                "for": "Michael Sandala",
+                "by": "Mike & Sue Rock"
+            },
+            {
+                "for": "Thérèse Dedaele-Gadoury",
+                "by": "Suzanne Beneteau"
+            },
+            {
+                "for": "Cathy & Brendan Barkovic",
+                "by": "The family"
+            },
+            {
+                "for": "Nicola & Ida Cipparrone",
+                "by": "Grandchildren"
+            },
+            {
+                "for": "Chuck & Eleanor Tolmie (30A)",
+                "by": "The family"
+            }
+        ],
+        "source_bulletin_link": "https://catholicfamily.ca/bulletin",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "ste-anne-tecumseh",
+        "date": "2026-12-01",
+        "time": "0830",
+        "intentions": [
+            {
+                "for": "Janine Pelchat",
+                "by": "Jacqueline & Désiré Pelchat"
+            },
+            {
+                "for": "December members of the Oswald & Clelland families",
+                "by": "Margaret Aline Mantha"
+            },
+            {
+                "for": "Nancy Zink",
+                "by": "Josh Loop"
+            },
+            {
+                "for": "December members of the Marazita family",
+                "by": "Nina Marazita"
+            },
+            {
+                "for": "Antonio Santilli",
+                "by": "The family"
+            }
+        ],
+        "source_bulletin_link": "https://catholicfamily.ca/bulletin",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "st-simon-st-jude-belle-river",
+        "date": "2026-12-01",
+        "time": "0830",
+        "intentions": [
+            {
+                "for": "4th Degree K of C members, sick or deceased",
+                "by": ""
+            },
+            {
+                "for": "3rd Degree K of C members, sick, deceased or distressed",
+                "by": ""
+            },
+            {
+                "for": "Souls in Purgatory",
+                "by": "A parishioner"
+            }
+        ],
+        "source_bulletin_link": "https://catholicfamily.ca/bulletin",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "good-shepherd-tecumseh",
+        "date": "2026-12-02",
+        "time": "1215",
+        "intentions": [
+            {
+                "for": "Jerome & Anne Marie Terris",
+                "by": "Cora"
+            },
+            {
+                "for": "Theresa Nassar",
+                "by": "The family"
+            },
+            {
+                "for": "Ruthan Sinn",
+                "by": "Elaine Sylvester"
+            },
+            {
+                "for": "Maurice Campeau",
+                "by": "Marcel Papineau"
+            },
+            {
+                "for": "Jack George",
+                "by": "Cora"
+            },
+            {
+                "for": "Anne Marie Wilson-Grossett",
+                "by": "C. W. L."
+            }
+        ],
+        "source_bulletin_link": "https://catholicfamily.ca/bulletin",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "ste-anne-tecumseh",
+        "date": "2026-12-02",
+        "time": "0830",
+        "intentions": [
+            {
+                "for": "Lawrence & Odile Shepherd",
+                "by": "Robert Labbé"
+            },
+            {
+                "for": "Intentions of the Loop Family",
+                "by": "Joshua and Joanna"
+            },
+            {
+                "for": "Claudio LaCivita",
+                "by": "LaCivita Family"
+            },
+            {
+                "for": "Larry Bacon",
+                "by": "J & M Duffy"
+            },
+            {
+                "for": "Alberto Macera",
+                "by": "Nancy Macera"
+            },
+            {
+                "for": "Celistina Abdegano",
+                "by": "Yoleima Molina"
+            }
+        ],
+        "source_bulletin_link": "https://catholicfamily.ca/bulletin",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "ste-anne-tecumseh",
+        "date": "2026-12-03",
+        "time": "0830",
+        "intentions": [
+            {
+                "for": "Sharon Quick",
+                "by": "Carl Idzinski"
+            },
+            {
+                "for": "Celestina Abdegano",
+                "by": "Yoleima Gow"
+            },
+            {
+                "for": "Claire Pomerleau",
+                "by": "The family"
+            },
+            {
+                "for": "Barb Lather (8A)",
+                "by": "Boyd, Mom and family"
+            },
+            {
+                "for": "Edward & Emma Speeckaert",
+                "by": "Brian McCormick"
+            },
+            {
+                "for": "Grace of Holy Families",
+                "by": "A parishioner"
+            }
+        ],
+        "source_bulletin_link": "https://catholicfamily.ca/bulletin",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "st-simon-st-jude-belle-river",
+        "date": "2026-12-03",
+        "time": "0830",
+        "intentions": [
+            {
+                "for": "Mireille Bellehumeur",
+                "by": "Jacqueline & Désiré Pelchat"
+            },
+            {
+                "for": "In thanksgiving 60th Wed. Ann.",
+                "by": "John & Pauline Levesque"
+            },
+            {
+                "for": "Edward & Madeleine Mailloux",
+                "by": "Maurice, Claudette & family"
+            }
+        ],
+        "source_bulletin_link": "https://catholicfamily.ca/bulletin",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "good-shepherd-tecumseh",
+        "date": "2026-12-03",
+        "time": "1830",
+        "intentions": [
+            {
+                "for": "Veronica Odobi",
+                "by": "Cora"
+            },
+            {
+                "for": "Deceased members of the Mikhail & Aziz Family",
+                "by": "Family"
+            },
+            {
+                "for": "Souls in Purgatory",
+                "by": "The Beltran Family"
+            },
+            {
+                "for": "December members of the Kennedy Family",
+                "by": "The Beltran Family"
+            },
+            {
+                "for": "Roberto Rossi",
+                "by": "Ellen Dupuis"
+            },
+            {
+                "for": "Isabella Barile and Antonietta Bonasso",
+                "by": "Barile Family"
+            }
+        ],
+        "source_bulletin_link": "https://catholicfamily.ca/bulletin",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "st-simon-st-jude-belle-river",
+        "date": "2026-12-04",
+        "time": "0930",
+        "intentions": [
+            {
+                "for": "Yvette G. Campeau",
+                "by": "Tim Mousseau"
+            },
+            {
+                "for": "Rosaire Lacharité",
+                "by": "Mary Jean Ferriss"
+            },
+            {
+                "for": "Intentions of Fr. Paul Kim",
+                "by": "Jeanne Lauzon"
+            },
+            {
+                "for": "Karen Parmenger",
+                "by": "Gail & Frank Bagatto"
+            },
+            {
+                "for": "Souls in Purgatory",
+                "by": "A parishioner"
+            }
+        ],
+        "source_bulletin_link": "https://catholicfamily.ca/bulletin",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "ste-anne-tecumseh",
+        "date": "2026-12-04",
+        "time": "0830",
+        "intentions": [
+            {
+                "for": "Celestina Abdegano",
+                "by": "Yoleima Molina"
+            },
+            {
+                "for": "Doreen Murphy",
+                "by": "Eileen Langlois"
+            },
+            {
+                "for": "December members of the Beuglet & Ryan Families",
+                "by": "Jeanne Jason Huggins"
+            },
+            {
+                "for": "Jason Huggins",
+                "by": "Mom & Dad"
+            },
+            {
+                "for": "Margarita & Armando Colasanti",
+                "by": "Sylvana Colasanti"
+            },
+            {
+                "for": "December members of the Laforêt-LeBlanc Families",
+                "by": "André & Elaine LeBlanc"
+            }
+        ],
+        "source_bulletin_link": "https://catholicfamily.ca/bulletin",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "ste-anne-tecumseh",
+        "date": "2026-12-05",
+        "time": "0830",
+        "intentions": [
+            {
+                "for": "Rita Roy (39A)",
+                "by": "Gil Roy & Family"
+            },
+            {
+                "for": "Theodore Zink",
+                "by": "Josh Loop"
+            },
+            {
+                "for": "Souls in Purgatory",
+                "by": "W. Juricic"
+            },
+            {
+                "for": "Intentions of Shelley Sales",
+                "by": "Joyce Bruner"
+            },
+            {
+                "for": "Living & deceased members of the Secular Franciscan Fraternity",
+                "by": ""
+            },
+            {
+                "for": "Elaine LeBlanc",
+                "by": "Marie-Jeanne & Jean-Marc Larocque"
+            }
+        ],
+        "source_bulletin_link": "https://catholicfamily.ca/bulletin",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "st-michaels-leamington",
+        "date": "2026-12-01",
+        "time": "1830",
+        "intentions": [
+            {
+                "for": "Albert Chambers & deceased members of the Martin & Chambers Families",
+                "by": ""
+            },
+            {
+                "for": "Mike Molliconi",
+                "by": ""
+            },
+            {
+                "for": "Joaquim & Patrick Santos",
+                "by": ""
+            },
+            {
+                "for": "Jose V. Pacheco",
+                "by": ""
+            },
+            {
+                "for": "Kay Shaw & living and deceased members of the Derbyshire & Shaw Families",
+                "by": ""
+            },
+            {
+                "for": "Mary DeGoey & living and deceased members of the DeGoey & Jansen Families",
+                "by": ""
+            }
+        ],
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/076/",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "st-michaels-leamington",
+        "date": "2026-12-02",
+        "time": "0830",
+        "intentions": [
+            {
+                "for": "Ernest Knox, Oscar Michaud & Therese Levesque",
+                "by": ""
+            },
+            {
+                "for": "Frank Silveira & all living and deceased family members",
+                "by": ""
+            },
+            {
+                "for": "Toz Ilario",
+                "by": ""
+            },
+            {
+                "for": "Theresa Nassar",
+                "by": ""
+            },
+            {
+                "for": "Virgilio Pereira",
+                "by": ""
+            },
+            {
+                "for": "Living and deceased members of the Hibbard & Jeffery Families",
+                "by": ""
+            }
+        ],
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/076/",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "our-lady-of-the-most-blessed-sacrament-wheatley",
+        "date": "2026-12-02",
+        "time": "1830",
+        "intentions": [
+            {
+                "for": "Manuel Mauricio & Conceicao DeMelo & deceased family members",
+                "by": ""
+            },
+            {
+                "for": "Antonio & Alberto Vieira",
+                "by": ""
+            },
+            {
+                "for": "Maria & Gabriel Teves",
+                "by": ""
+            },
+            {
+                "for": "Florinda & Manuel Baptista & living and deceased family members",
+                "by": ""
+            },
+            {
+                "for": "Hortencia & Manuel Resendes & all Holy Souls in Purgatory",
+                "by": ""
+            },
+            {
+                "for": "Manuel De Sousa",
+                "by": ""
+            }
+        ],
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/076/",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "st-john-de-brebeuf-kingsville",
+        "date": "2026-12-02",
+        "time": "1830",
+        "intentions": [
+            {
+                "for": "Joana Santos & Alfredo Ferreira in honour of St. Joseph for a peaceful death",
+                "by": ""
+            },
+            {
+                "for": "Miguel & Alterita Mastronardi",
+                "by": ""
+            },
+            {
+                "for": "Muluzca Vasquez",
+                "by": ""
+            }
+        ],
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/076/",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "st-michaels-leamington",
+        "date": "2026-12-03",
+        "time": "0830",
+        "intentions": [
+            {
+                "for": "Mary Witt",
+                "by": ""
+            },
+            {
+                "for": "Vitorino & Maria Baptista & all deceased family members",
+                "by": ""
+            },
+            {
+                "for": "Rigo Gonzalez, Marizella Ospino & children",
+                "by": ""
+            },
+            {
+                "for": "Ralph & Ida Mastronardi",
+                "by": ""
+            },
+            {
+                "for": "Anthony Gori",
+                "by": ""
+            },
+            {
+                "for": "Manuel Mendonça & Leolinda & Jose Pacheco",
+                "by": ""
+            }
+        ],
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/076/",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "our-lady-of-the-most-blessed-sacrament-wheatley",
+        "date": "2026-12-03",
+        "time": "1030",
+        "intentions": [
+            {
+                "for": "Maria & Gabriel Teves",
+                "by": ""
+            },
+            {
+                "for": "Alice Cowette",
+                "by": ""
+            },
+            {
+                "for": "All Holy Souls in Purgatory",
+                "by": ""
+            }
+        ],
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/076/",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "st-john-de-brebeuf-kingsville",
+        "date": "2026-12-04",
+        "time": "0930",
+        "intentions": [
+            {
+                "for": "Patrick Doherty Jr.",
+                "by": ""
+            },
+            {
+                "for": "Gloria Mertz",
+                "by": ""
+            },
+            {
+                "for": "Leno Lammite, Paul & Jim Gaffan",
+                "by": ""
+            }
+        ],
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/076/",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "church_id": "st-joseph-river-canard",
+        "date": "2026-12-01",
+        "time": "1830",
+        "intentions": [
+            {
+                "for": "Marie Tremblay (2nd)",
+                "by": "her family"
+            },
+            {
+                "for": "Joanne Hagman (6th)",
+                "by": "her family"
+            },
+            {
+                "for": "Intentions of Richard Hieno",
+                "by": "Kirk & Anita"
+            },
+            {
+                "for": "Intentions of Bart & Carmen DiPasquale",
+                "by": "Gervais Family"
+            }
+        ],
+        "source_bulletin_link": "https://4e1jla.sites.ecatholic.com/bulletin",
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "church_id": "st-joseph-river-canard",
+        "date": "2026-12-02",
+        "time": "0930",
+        "intentions": [
+            {
+                "for": "Carol Clark",
+                "by": "Helen Johnson"
+            },
+            {
+                "for": "Debbie Adam",
+                "by": "Connie Scalzi"
+            },
+            {
+                "for": "December members of the Angelini family",
+                "by": "family"
+            },
+            {
+                "for": "Lise Kaput",
+                "by": "Chris St. Germain"
+            }
+        ],
+        "source_bulletin_link": "https://4e1jla.sites.ecatholic.com/bulletin",
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "church_id": "sacred-heart-lasalle",
+        "date": "2026-12-03",
+        "time": "1830",
+        "intentions": [
+            {
+                "for": "Linda Bouchard (1st)",
+                "by": "Denis & Judith"
+            },
+            {
+                "for": "Saverio & Maria Mistretta",
+                "by": "Vince & Mary"
+            },
+            {
+                "for": "Rainay Caruana",
+                "by": "the family"
+            },
+            {
+                "for": "December members of the Piscunieri family",
+                "by": "the family"
+            }
+        ],
+        "source_bulletin_link": "https://4e1jla.sites.ecatholic.com/bulletin",
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "church_id": "sacred-heart-lasalle",
+        "date": "2026-12-04",
+        "time": "0900",
+        "intentions": [
+            {
+                "for": "Erminio & Maria Gesmini",
+                "by": "the family"
+            },
+            {
+                "for": "Vince Commisso",
+                "by": "Scalzi family"
+            },
+            {
+                "for": "Souls in Purgatory",
+                "by": "a parishioner"
+            }
+        ],
+        "source_bulletin_link": "https://4e1jla.sites.ecatholic.com/bulletin",
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "church_id": "st-joseph-river-canard",
+        "date": "2026-12-05",
+        "time": "1630",
+        "intentions": [
+            {
+                "for": "For the intentions of the people of God",
+                "by": ""
+            }
+        ],
+        "source_bulletin_link": "https://4e1jla.sites.ecatholic.com/bulletin",
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "church_id": "sacred-heart-lasalle",
+        "date": "2026-12-06",
+        "time": "0900",
+        "intentions": [
+            {
+                "for": "For the intentions of the people of God",
+                "by": ""
+            }
+        ],
+        "source_bulletin_link": "https://4e1jla.sites.ecatholic.com/bulletin",
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "church_id": "st-joseph-river-canard",
+        "date": "2026-12-06",
+        "time": "1100",
+        "intentions": [
+            {
+                "for": "For the intentions of the people of God",
+                "by": ""
+            }
+        ],
+        "source_bulletin_link": "https://4e1jla.sites.ecatholic.com/bulletin",
+        "extracted_at": "2026-11-30T19:30:00-05:00"
     }
 ]

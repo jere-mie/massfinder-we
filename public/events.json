@@ -14900,7 +14900,7 @@
     {
         "id": "wl26gen1",
         "title": "Genesis Youth Group (Grades 3 to 6)",
-        "description": "Genesis is a drop-in youth group for students in grades 3 to 6 at Ste. Anne Parish. The six-week program meets Thursdays from November 5 to December 10, from 6:30 to 7:30 p.m. Children may attend any week. Activities include prayer, games, friendship and faith.",
+        "description": "Genesis is a drop-in youth group for students in grades 3 to 6 at Ste. Anne Parish. The six-week program meets Thursdays from November 5 to December 10, from 6:30 to 7:30 p.m. Children may attend any week. The final sessions are December 3 and 10. Activities include prayer, games, friendship and faith.",
         "church_id": "ste-anne-tecumseh",
         "church_name": "Ste. Anne",
         "family_of_parishes": "Windsor-Lake St. Clair Catholic Family of Parishes",
@@ -14909,12 +14909,12 @@
         "end_time": "1930",
         "location": "Ste. Anne Parish",
         "source_bulletin_link": "https://catholicfamily.ca/bulletin",
-        "source_bulletin_date": "2026-11-08",
+        "source_bulletin_date": "2026-11-29",
         "tags": [
             "youth",
             "faith_formation"
         ],
-        "extracted_at": "2026-11-10T12:00:00-05:00"
+        "extracted_at": "2026-11-30T18:00:00-05:00"
     },
     {
         "id": "wl26waw1",
@@ -16937,15 +16937,14 @@
         "church_id": "good-shepherd-tecumseh",
         "church_name": "Good Shepherd",
         "family_of_parishes": "Windsor-Lake St. Clair Catholic Family of Parishes",
-        "location": "Good Shepherd Parish",
-        "description": "The Advent small group meets Tuesdays from 7:00 to 8:30 p.m. through December 15 at Good Shepherd. Sessions meet in the front of St. William Hall. Register at CatholicFamily.ca/advent.",
+        "location": "St. William Hall",
+        "description": "The Advent Small Group meets Tuesdays from November 24 through December 15, 7:00 to 8:30 p.m. at Good Shepherd Parish, St. William Hall. The group uses Scripture, sacred music, art and imaginative prayer to reflect on the story of Christ’s birth. Registration details are at CatholicFamily.ca/adventgroups.",
         "tags": [
-            "faith_formation",
-            "seasonal"
+            "faith_formation"
         ],
         "source_bulletin_link": "https://catholicfamily.ca/bulletin",
-        "source_bulletin_date": "2026-11-22",
-        "extracted_at": "2026-11-24T16:30:00-05:00"
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
     },
     {
         "id": "wl26arch",
@@ -18291,20 +18290,20 @@
         "id": "wh26choirfest",
         "title": "Festival of Choirs at Assumption Church",
         "date": "2026-12-13",
-        "start_time": "1700",
+        "start_time": "1730",
         "end_time": null,
         "church_id": "our-lady-of-the-assumption-windsor",
-        "church_name": "Our Lady of the Assumption",
+        "church_name": "Assumption",
         "family_of_parishes": "Windsor Heritage Catholic Family of Parishes",
         "location": "Assumption Church",
-        "description": "The Windsor Heritage Catholic Family of Parishes holds its first Festival of Choirs Sunday, December 13 at 5:00 p.m. at Assumption Church. Parish music ministries perform a service of Lessons and Carols. There is no cost, and all parishioners are welcome.",
+        "description": "The Windsor Heritage Family of Catholic Parishes presents Advent Lessons and Carols Sunday, December 13 at 5:30 p.m. in historic Assumption Church. The program features parish choirs, hymns and readings tracing salvation history. Free parking is available and everyone is welcome.",
         "tags": [
-            "music_arts",
+            "music",
             "seasonal"
         ],
         "source_bulletin_link": "https://www.parishbulletins.com/bulletins/179/",
-        "source_bulletin_date": "2026-11-15",
-        "extracted_at": "2026-11-17T12:00:00-05:00"
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
     },
     {
         "id": "wh26qj60",
@@ -18431,16 +18430,15 @@
         "church_id": "st-simon-st-jude-belle-river",
         "church_name": "St. Simon & St. Jude",
         "family_of_parishes": "Windsor-Lake St. Clair Catholic Family of Parishes",
-        "location": "St. Simon & St. Jude Parish Hall",
-        "description": "Breakfast with Santa is Sunday, December 6 at St. Simon & St. Jude Parish Hall. Doors open at 9:30 a.m. and Santa arrives then. Breakfast is served from 10:30 a.m. to 12:30 p.m. Tickets are $18 for adults. Children 12 and under are free thanks to a donation from Knights of Columbus Council 2775. Bring non-perishable food or canned goods for the food bank.",
+        "location": "St. Simon & St. Jude Hall",
+        "description": "Breakfast with Santa is Sunday, December 6 at St. Simon & St. Jude Hall. Doors open at 9:30 a.m. and breakfast is served from 10:30 a.m. to 12:30 p.m. Adult tickets are $18. Children 12 and under are free, thanks to the Knights of Columbus Council 2775. Contact Lorraine Rodriguez at 519-816-3646 or 519-728-1652 for tickets. Donations of nonperishable food or canned goods for the food bank are welcome.",
         "tags": [
-            "seasonal",
             "family",
-            "social"
+            "seasonal"
         ],
         "source_bulletin_link": "https://catholicfamily.ca/bulletin",
-        "source_bulletin_date": "2026-11-22",
-        "extracted_at": "2026-11-24T16:30:00-05:00"
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T19:30:00-05:00"
     },
     {
         "id": "wl26cwl4",
@@ -18951,20 +18949,21 @@
     {
         "id": "ce26uncork",
         "title": "Theology Uncorked: Keeping Christmas Catholic",
-        "description": "Theology Uncorked is for ages 19 and up. “Keeping Christmas Catholic” with Fr. Peter D’Oria is Friday, December 11 at 7:00 p.m. at Holy Name of Jesus. Register online.",
+        "description": "Fr. Pio D’Oria leads Theology Uncorked for adults age 19 and older on Friday, December 11 at 7:00 p.m. at Holy Name of Jesus Church. The topic is “Keeping Christmas Catholic.” Register online.",
         "family_of_parishes": "Central Essex County Catholic Family of Parishes",
         "date": "2026-12-11",
         "start_time": "1900",
         "end_time": null,
         "church_id": "holy-name-of-jesus-essex",
         "church_name": "Holy Name of Jesus",
-        "location": "Holy Name of Jesus",
+        "location": "Holy Name of Jesus Church",
         "tags": [
-            "formation"
+            "faith_formation",
+            "community"
         ],
-        "source_bulletin_link": "https://files.ecatholic.com/26217/bulletins/20250720.pdf?t=1752849709000",
-        "source_bulletin_date": "2026-11-22",
-        "extracted_at": "2026-11-24T16:30:00-05:00"
+        "source_bulletin_link": "https://5q3p4a.sites.ecatholic.com/bulletins",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T19:30:00-05:00"
     },
     {
         "id": "ce26rooted2",
@@ -19385,8 +19384,8 @@
     },
     {
         "id": "ew26light",
-        "title": "Light Up for Christ",
-        "description": "Knights of Columbus Council 8919 invites families to join the youth group for Light Up for Christ Tuesday, December 1 at 6:30 p.m. at Our Lady of the Atonement. The gathering marks the birth of the Light of the World. Cookies and hot chocolate follow.",
+        "title": "Light Up for Christ at Our Lady of the Atonement",
+        "description": "The Knights of Columbus invite families and youth to bless the outdoor creche and celebrate the Light of the World Tuesday, December 1 at 6:30 p.m. Cookies and hot chocolate follow.",
         "family_of_parishes": "East Windsor Catholic Family of Parishes",
         "date": "2026-12-01",
         "start_time": "1830",
@@ -19395,12 +19394,12 @@
         "church_name": "Our Lady of the Atonement",
         "location": "Our Lady of the Atonement",
         "tags": [
-            "advent",
-            "devotion"
+            "faith_formation",
+            "family"
         ],
-        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/032/August 3 2025.pdf",
-        "source_bulletin_date": "2026-11-22",
-        "extracted_at": "2026-11-24T16:30:00-05:00"
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/032/",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
     },
     {
         "id": "ew26prayer",
@@ -19424,21 +19423,21 @@
     {
         "id": "wl26nicholas",
         "title": "St. Nicholas Workshop",
-        "description": "Families and seniors are invited to the St. Nicholas Workshop Saturday, December 12 from 11:00 a.m. to 1:00 p.m. in Ste. Anne Parish Hall. Children must attend with a parent. Registration will open soon.",
+        "description": "Families with children and seniors are invited to the St. Nicholas Workshop Saturday, December 12 from 11:00 a.m. to 1:00 p.m. at Ste. Anne Church Hall. Children must be accompanied by an adult. The program includes stories, videos, prayer, crafts and snacks. Bring a nut-free treat for the Christmas potluck. A suggested $5 donation is welcome. Register at CatholicFamily.ca/StNick.",
         "family_of_parishes": "Windsor-Lake St. Clair Catholic Family of Parishes",
         "date": "2026-12-12",
         "start_time": "1100",
         "end_time": "1300",
         "church_id": "ste-anne-tecumseh",
         "church_name": "Ste. Anne",
-        "location": "Ste. Anne Parish Hall",
+        "location": "Ste. Anne Church Hall",
         "tags": [
             "family",
-            "advent"
+            "faith_formation"
         ],
-        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/032/August 3 2025.pdf",
-        "source_bulletin_date": "2026-11-22",
-        "extracted_at": "2026-11-24T16:30:00-05:00"
+        "source_bulletin_link": "https://catholicfamily.ca/bulletin",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T20:00:00-05:00"
     },
     {
         "id": "wl26healing",
@@ -19627,22 +19626,22 @@
     },
     {
         "id": "wl26curs",
-        "title": "Cursillo Ultreya",
-        "description": "Cursillo Ultreya meets Friday, December 11 at 7:30 p.m. at Sacred Heart Church, 1425 Divine Street in LaSalle. All Cursillistas are welcome.",
-        "family_of_parishes": "Windsor-Lake St. Clair Catholic Family of Parishes",
+        "title": "Cursillo Ultreya at St. Joseph",
+        "description": "Cursillistas are invited to an Ultreya Friday, December 11 at 7:30 p.m. at St. Joseph Church, 9399 Townline Road, River Canard. Bring a snack for the social. Set up begins at 6:45 p.m.",
+        "family_of_parishes": "LaSalle River Canard Catholic Family of Parishes",
         "date": "2026-12-11",
         "start_time": "1930",
         "end_time": null,
-        "church_id": "sacred-heart-lasalle",
-        "church_name": "Sacred Heart",
-        "location": "Sacred Heart Church",
+        "church_id": "st-joseph-river-canard",
+        "church_name": "St. Joseph",
+        "location": "St. Joseph Church, 9399 Townline Road",
         "tags": [
             "faith_formation",
             "community"
         ],
-        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/032/August 3 2025.pdf",
-        "source_bulletin_date": "2026-11-22",
-        "extracted_at": "2026-11-24T16:30:00-05:00"
+        "source_bulletin_link": "https://4e1jla.sites.ecatholic.com/bulletin",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T20:00:00-05:00"
     },
     {
         "id": "wl26soupjan",
@@ -19928,7 +19927,7 @@
     {
         "id": "wh26xmasgala",
         "title": "St. Alphonsus Cares Christmas Gala",
-        "description": "St. Alphonsus Cares hosts a Christmas Gala Sunday, December 20 from 2:00 to 4:00 p.m. The gathering includes lunch and costs $15 per person. Sign up by November 30. Attendance is limited to 75 guests.",
+        "description": "St. Alphonsus Cares hosts a Christmas Gala Sunday, December 20 from 2:00 to 4:00 p.m. The gathering includes lunch and costs $15 per person. Sign up by December 7. Attendance is limited to 75 guests.",
         "family_of_parishes": "Windsor Heritage Catholic Family of Parishes",
         "date": "2026-12-20",
         "start_time": "1400",
@@ -19940,9 +19939,9 @@
             "seasonal",
             "community"
         ],
-        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/179/November 30 2025.pdf",
-        "source_bulletin_date": "2026-11-22",
-        "extracted_at": "2026-11-24T16:30:00-05:00"
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T18:00:00-05:00",
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/179/"
     },
     {
         "id": "wh26mealdec",
@@ -19984,9 +19983,9 @@
     {
         "id": "rc26storycross",
         "title": "Our Story Cross at OLPH",
-        "description": "A wooden cross will be at Our Lady of Perpetual Help over the weekend of November 28 and 29. Parishioners are invited to add a thumbprint as a sign of the community coming together to share its stories.",
+        "description": "A wooden cross is available at Our Lady of Perpetual Help Church for parishioners to add a thumbprint as a sign of the community coming together and sharing its stories. Those who attended the anniversary dinner were invited to leave a mark, and the invitation is now open to everyone.",
         "family_of_parishes": "Windsor Heritage Catholic Family of Parishes",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "start_time": null,
         "end_time": null,
         "church_id": "our-lady-of-perpetual-help-windsor",
@@ -19995,9 +19994,9 @@
         "tags": [
             "community"
         ],
-        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/179/November 30 2025.pdf",
-        "source_bulletin_date": "2026-11-22",
-        "extracted_at": "2026-11-24T16:30:00-05:00"
+        "source_bulletin_link": "https://www.olph.dionet.org/bulletins",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T19:30:00-05:00"
     },
     {
         "id": "wl26shawl2",
@@ -20017,5 +20016,785 @@
         "source_bulletin_link": "https://www.parishbulletins.com/bulletins/179/November 30 2025.pdf",
         "source_bulletin_date": "2026-11-22",
         "extracted_at": "2026-11-24T16:30:00-05:00"
+    },
+    {
+        "id": "ah26servers",
+        "title": "Adult Altar Server Training for Funerals",
+        "description": "A training session for adults interested in serving at funerals is Saturday, December 5 at 10:00 a.m. at St. John the Baptist Church.",
+        "family_of_parishes": "Amherstburg-Harrow Catholic Family of Parishes",
+        "date": "2026-12-05",
+        "start_time": "1000",
+        "end_time": null,
+        "church_id": "st-john-the-baptist-amherstburg",
+        "church_name": "St. John the Baptist",
+        "location": "St. John the Baptist Church or St. Anthony of Padua Church",
+        "tags": [
+            "service",
+            "training"
+        ],
+        "source_bulletin_link": "https://www.ahcfop.ca/bulletins",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "ah26coffee",
+        "title": "Coffee Social at St. John the Baptist",
+        "description": "Join the parish for coffee, tea, juice and baked goods after the 9:00 a.m. Mass on Friday, December 4 in the Father Ware Room.",
+        "family_of_parishes": "Amherstburg-Harrow Catholic Family of Parishes",
+        "date": "2026-12-04",
+        "start_time": null,
+        "end_time": null,
+        "church_id": "st-john-the-baptist-amherstburg",
+        "church_name": "St. John the Baptist",
+        "location": "Father Ware Room",
+        "tags": [
+            "community"
+        ],
+        "source_bulletin_link": "https://www.ahcfop.ca/bulletins",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "id": "ah26sheen",
+        "title": "Advent and Christmas with Archbishop Fulton Sheen",
+        "description": "Allan Smith presents an Advent and Christmas reflection on Friday, December 4 at 7:00 p.m. at St. John the Baptist Church.",
+        "family_of_parishes": "Amherstburg-Harrow Catholic Family of Parishes",
+        "date": "2026-12-04",
+        "start_time": "1900",
+        "end_time": null,
+        "church_id": "st-john-the-baptist-amherstburg",
+        "church_name": "St. John the Baptist",
+        "location": "St. John the Baptist Church",
+        "tags": [
+            "faith_formation"
+        ],
+        "source_bulletin_link": "https://www.ahcfop.ca/bulletins",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "id": "ah26familyskate",
+        "title": "Family Skate at Harrow Arena",
+        "description": "Families are invited to skate Tuesday, December 22 from 5:00 to 7:00 p.m. at Harrow Arena, 243 McAffee Street. Children under 17 must wear a helmet. Hot chocolate and treats will be provided.",
+        "family_of_parishes": "Amherstburg-Harrow Catholic Family of Parishes",
+        "date": "2026-12-22",
+        "start_time": "1700",
+        "end_time": "1900",
+        "church_id": null,
+        "church_name": "Amherstburg-Harrow Catholic Family of Parishes",
+        "location": "Harrow Arena, 243 McAffee Street",
+        "tags": [
+            "family",
+            "community"
+        ],
+        "source_bulletin_link": "https://www.ahcfop.ca/bulletins",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "id": "ce26cwlxmas",
+        "title": "St. Clement CWL Christmas Meeting",
+        "description": "The St. Clement Catholic Women’s League meets Monday, December 7 at 6:00 p.m. at McGregor Community Centre. Bring finger food and loonies for the gift auction.",
+        "family_of_parishes": "Central Essex County Catholic Family of Parishes",
+        "date": "2026-12-07",
+        "start_time": "1800",
+        "end_time": null,
+        "church_id": "st-clement-mcgregor",
+        "church_name": "St. Clement",
+        "location": "McGregor Community Centre",
+        "tags": [
+            "community"
+        ],
+        "source_bulletin_link": "https://5q3p4a.sites.ecatholic.com/bulletins",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "id": "ce26sacristans",
+        "title": "St. Clement Sacristans Meeting",
+        "description": "St. Clement sacristans meet after Mass on Sunday, December 6 at St. Clement Church. The bulletin does not specify the Mass time.",
+        "family_of_parishes": "Central Essex County Catholic Family of Parishes",
+        "date": "2026-12-06",
+        "start_time": null,
+        "end_time": null,
+        "church_id": "st-clement-mcgregor",
+        "church_name": "St. Clement",
+        "location": "St. Clement Church",
+        "tags": [
+            "community"
+        ],
+        "source_bulletin_link": "https://5q3p4a.sites.ecatholic.com/bulletins",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "id": "ce26coffee",
+        "title": "St. Clement Church Coffee Sunday",
+        "description": "Coffee and treats will be served after Mass on Sunday, December 6 at St. Clement Church.",
+        "family_of_parishes": "Central Essex County Catholic Family of Parishes",
+        "date": "2026-12-06",
+        "start_time": null,
+        "end_time": null,
+        "church_id": "st-clement-mcgregor",
+        "church_name": "St. Clement",
+        "location": "St. Clement Church",
+        "tags": [
+            "community"
+        ],
+        "source_bulletin_link": "https://5q3p4a.sites.ecatholic.com/bulletins",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "id": "ce26thr2",
+        "title": "THRIVE Youth Group (Grades 9 to 12)",
+        "description": "THRIVE is a youth group for grades 9 to 12. The group meets Sunday, November 29 from 7:00 to 9:00 p.m. in Holy Name of Jesus Hall.",
+        "family_of_parishes": "Central Essex County Catholic Family of Parishes",
+        "date": "2026-11-29",
+        "start_time": "1900",
+        "end_time": "2100",
+        "church_id": "holy-name-of-jesus-essex",
+        "church_name": "Holy Name of Jesus",
+        "location": "Holy Name of Jesus Hall",
+        "tags": [
+            "youth",
+            "faith_formation"
+        ],
+        "source_bulletin_link": "https://5q3p4a.sites.ecatholic.com/bulletins",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "sw26prayer",
+        "title": "Morning Prayer at Sacred Heart",
+        "description": "Join Deacon Art and Kelly for morning prayer Saturday, December 5 at 8:30 a.m. at Sacred Heart Church. Everyone is welcome.",
+        "family_of_parishes": "South Windsor Catholic Family of Parishes",
+        "date": "2026-12-05",
+        "start_time": "0830",
+        "end_time": null,
+        "church_id": null,
+        "church_name": "Sacred Heart",
+        "location": "Sacred Heart Church",
+        "tags": [
+            "prayer"
+        ],
+        "source_bulletin_link": "https://ly42ja.sites.ecatholic.com/bulletins",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "rc26adoration",
+        "title": "Adoration of the Blessed Sacrament at St. Michael",
+        "description": "Adoration of the Blessed Sacrament is Friday, December 4 from 8:30 a.m. to 5:00 p.m. at St. Michael’s Church, 2153 Parkwood Avenue.",
+        "family_of_parishes": "Rose City Central Catholic Family of Parishes",
+        "date": "2026-12-04",
+        "start_time": "0830",
+        "end_time": "1700",
+        "church_id": "immaculate-heart-windsor",
+        "church_name": "St. Michael’s",
+        "location": "St. Michael’s Church, 2153 Parkwood Avenue",
+        "tags": [
+            "prayer"
+        ],
+        "source_bulletin_link": "https://www.olph.dionet.org/bulletins",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "rc26bin5",
+        "title": "OLPH Bingo and Gaming",
+        "description": "The next OLPH bingo and gaming date is Tuesday, December 29 from 10:00 a.m. to noon at All Star Gaming Centre on Walker Road.",
+        "family_of_parishes": "Rose City Central Catholic Family of Parishes",
+        "date": "2026-12-29",
+        "start_time": "1000",
+        "end_time": "1200",
+        "church_id": "our-lady-of-perpetual-help-windsor",
+        "church_name": "Our Lady of Perpetual Help",
+        "location": "All Star Gaming Centre on Walker Road",
+        "tags": [
+            "fundraiser"
+        ],
+        "source_bulletin_link": "https://www.olph.dionet.org/bulletins",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "ew26recon5",
+        "title": "Sacrament of Reconciliation at St. John Vianney",
+        "description": "Confessions are available Saturday, December 5 from 11:00 a.m. to noon at St. John Vianney.",
+        "family_of_parishes": "East Windsor Catholic Family of Parishes",
+        "date": "2026-12-05",
+        "start_time": "1100",
+        "end_time": "1200",
+        "church_id": "st-john-vianney-windsor",
+        "church_name": "St. John Vianney",
+        "location": "St. John Vianney Church",
+        "tags": [
+            "sacrament"
+        ],
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/032/",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "id": "ew26recon19",
+        "title": "Sacrament of Reconciliation at East Windsor Churches",
+        "description": "Confessions are available Saturday, December 19 from 10:30 a.m. to noon at Our Lady of the Atonement and St. John Vianney.",
+        "family_of_parishes": "East Windsor Catholic Family of Parishes",
+        "date": "2026-12-19",
+        "start_time": "1030",
+        "end_time": "1200",
+        "church_id": "our-lady-of-the-atonement-windsor",
+        "church_name": "Our Lady of the Atonement",
+        "location": "Our Lady of the Atonement and St. John Vianney Churches",
+        "tags": [
+            "sacrament"
+        ],
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/032/",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "id": "ce26soul5",
+        "title": "SoulCore Saturday at Holy Name of Jesus",
+        "description": "SoulCore meets after the 8:30 a.m. Mass Saturday, December 5 in the St. André Bessette Room downstairs at Holy Name of Jesus.",
+        "family_of_parishes": "Central Essex County Catholic Family of Parishes",
+        "date": "2026-12-05",
+        "start_time": null,
+        "end_time": null,
+        "church_id": "holy-name-of-jesus-essex",
+        "church_name": "Holy Name of Jesus",
+        "location": "St. André Bessette Room",
+        "tags": [
+            "faith_formation",
+            "wellness"
+        ],
+        "source_bulletin_link": "https://5q3p4a.sites.ecatholic.com/bulletins",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "id": "ce26soul19",
+        "title": "SoulCore Saturday at Holy Name of Jesus",
+        "description": "SoulCore meets after the 8:30 a.m. Mass Saturday, December 19 in the parish hall at Holy Name of Jesus.",
+        "family_of_parishes": "Central Essex County Catholic Family of Parishes",
+        "date": "2026-12-19",
+        "start_time": null,
+        "end_time": null,
+        "church_id": "holy-name-of-jesus-essex",
+        "church_name": "Holy Name of Jesus",
+        "location": "Parish hall",
+        "tags": [
+            "faith_formation",
+            "wellness"
+        ],
+        "source_bulletin_link": "https://5q3p4a.sites.ecatholic.com/bulletins",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "ce26nativity",
+        "title": "Saints in Training Nativity Play and Christmas Party",
+        "description": "Children are invited to the Saints in Training Nativity Play and Christmas Party Sunday, December 6 at noon at Holy Name of Jesus Church and parish hall.",
+        "family_of_parishes": "Central Essex County Catholic Family of Parishes",
+        "date": "2026-12-06",
+        "start_time": "1200",
+        "end_time": null,
+        "church_id": "holy-name-of-jesus-essex",
+        "church_name": "Holy Name of Jesus",
+        "location": "Church and parish hall",
+        "tags": [
+            "family",
+            "seasonal"
+        ],
+        "source_bulletin_link": "https://5q3p4a.sites.ecatholic.com/bulletins",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "id": "nc26santa",
+        "title": "Breakfast with Santa at St. Theresa",
+        "description": "Breakfast with Santa is Sunday, December 6 from 10:00 a.m. to noon in St. Theresa Church Hall at 1991 Norman Road. The event is presented by Knights of Columbus Council 9793. A voluntary donation is collected at the door.",
+        "family_of_parishes": "North Central Windsor Catholic Family of Parishes",
+        "date": "2026-12-06",
+        "start_time": "1000",
+        "end_time": "1200",
+        "church_id": "st-theresas-windsor",
+        "church_name": "St. Theresa",
+        "location": "St. Theresa Church Hall, 1991 Norman Road",
+        "tags": [
+            "family",
+            "seasonal"
+        ],
+        "source_bulletin_link": "https://z253oa.sites.ecatholic.com/bulletins",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "ah26servers6",
+        "title": "Adult Altar Server Training for Funerals",
+        "description": "Training for adults interested in serving at funerals is Sunday, December 6 at 10:00 a.m. at St. Anthony of Padua Church.",
+        "family_of_parishes": "Amherstburg-Harrow Catholic Family of Parishes",
+        "date": "2026-12-06",
+        "start_time": "1000",
+        "end_time": null,
+        "church_id": "st-anthony-of-padua-harrow",
+        "church_name": "St. Anthony of Padua",
+        "location": "St. Anthony of Padua Church",
+        "tags": [
+            "service",
+            "training"
+        ],
+        "source_bulletin_link": "https://www.ahcfop.ca/bulletins",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T18:00:00-05:00"
+    },
+    {
+        "id": "lr27confirm1203",
+        "title": "Grade 8 Confirmation Preparation",
+        "description": "Grade 8 Confirmation preparation is offered in two weekly options. Thursday sessions run from 7:00 to 8:30 p.m. at Sacred Heart, and Saturday sessions run from 9:30 to 11:00 a.m. at St. Joseph. Students may attend whichever option best suits their schedule.",
+        "family_of_parishes": "LaSalle River Canard Catholic Family of Parishes",
+        "date": "2026-12-03",
+        "start_time": "1900",
+        "end_time": "2030",
+        "church_id": "sacred-heart-lasalle",
+        "church_name": "Sacred Heart",
+        "location": "Sacred Heart Church",
+        "source_bulletin_link": "https://4e1jla.sites.ecatholic.com/bulletin",
+        "source_bulletin_date": "2026-11-29",
+        "tags": [
+            "sacrament",
+            "faith_formation"
+        ],
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "lr27confirm1205",
+        "title": "Grade 8 Confirmation Preparation",
+        "description": "Grade 8 Confirmation preparation is offered in two weekly options. Thursday sessions run from 7:00 to 8:30 p.m. at Sacred Heart, and Saturday sessions run from 9:30 to 11:00 a.m. at St. Joseph. Students may attend whichever option best suits their schedule.",
+        "family_of_parishes": "LaSalle River Canard Catholic Family of Parishes",
+        "date": "2026-12-05",
+        "start_time": "0930",
+        "end_time": "1100",
+        "church_id": "st-joseph-river-canard",
+        "church_name": "St. Joseph",
+        "location": "St. Joseph Church",
+        "source_bulletin_link": "https://4e1jla.sites.ecatholic.com/bulletin",
+        "source_bulletin_date": "2026-11-29",
+        "tags": [
+            "sacrament",
+            "faith_formation"
+        ],
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "lr27confirm1210",
+        "title": "Grade 8 Confirmation Preparation",
+        "description": "Grade 8 Confirmation preparation is offered in two weekly options. Thursday sessions run from 7:00 to 8:30 p.m. at Sacred Heart, and Saturday sessions run from 9:30 to 11:00 a.m. at St. Joseph. Students may attend whichever option best suits their schedule.",
+        "family_of_parishes": "LaSalle River Canard Catholic Family of Parishes",
+        "date": "2026-12-10",
+        "start_time": "1900",
+        "end_time": "2030",
+        "church_id": "sacred-heart-lasalle",
+        "church_name": "Sacred Heart",
+        "location": "Sacred Heart Church",
+        "source_bulletin_link": "https://4e1jla.sites.ecatholic.com/bulletin",
+        "source_bulletin_date": "2026-11-29",
+        "tags": [
+            "sacrament",
+            "faith_formation"
+        ],
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "lr27confirm1212",
+        "title": "Grade 8 Confirmation Preparation",
+        "description": "Grade 8 Confirmation preparation is offered in two weekly options. Thursday sessions run from 7:00 to 8:30 p.m. at Sacred Heart, and Saturday sessions run from 9:30 to 11:00 a.m. at St. Joseph. Students may attend whichever option best suits their schedule.",
+        "family_of_parishes": "LaSalle River Canard Catholic Family of Parishes",
+        "date": "2026-12-12",
+        "start_time": "0930",
+        "end_time": "1100",
+        "church_id": "st-joseph-river-canard",
+        "church_name": "St. Joseph",
+        "location": "St. Joseph Church",
+        "source_bulletin_link": "https://4e1jla.sites.ecatholic.com/bulletin",
+        "source_bulletin_date": "2026-11-29",
+        "tags": [
+            "sacrament",
+            "faith_formation"
+        ],
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "lr27confirm0107",
+        "title": "Grade 8 Confirmation Preparation",
+        "description": "Grade 8 Confirmation preparation is offered in two weekly options. Thursday sessions run from 7:00 to 8:30 p.m. at Sacred Heart, and Saturday sessions run from 9:30 to 11:00 a.m. at St. Joseph. Students may attend whichever option best suits their schedule.",
+        "family_of_parishes": "LaSalle River Canard Catholic Family of Parishes",
+        "date": "2027-01-07",
+        "start_time": "1900",
+        "end_time": "2030",
+        "church_id": "sacred-heart-lasalle",
+        "church_name": "Sacred Heart",
+        "location": "Sacred Heart Church",
+        "source_bulletin_link": "https://4e1jla.sites.ecatholic.com/bulletin",
+        "source_bulletin_date": "2026-11-29",
+        "tags": [
+            "sacrament",
+            "faith_formation"
+        ],
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "lr27confirm0109",
+        "title": "Grade 8 Confirmation Preparation",
+        "description": "Grade 8 Confirmation preparation is offered in two weekly options. Thursday sessions run from 7:00 to 8:30 p.m. at Sacred Heart, and Saturday sessions run from 9:30 to 11:00 a.m. at St. Joseph. Students may attend whichever option best suits their schedule.",
+        "family_of_parishes": "LaSalle River Canard Catholic Family of Parishes",
+        "date": "2027-01-09",
+        "start_time": "0930",
+        "end_time": "1100",
+        "church_id": "st-joseph-river-canard",
+        "church_name": "St. Joseph",
+        "location": "St. Joseph Church",
+        "source_bulletin_link": "https://4e1jla.sites.ecatholic.com/bulletin",
+        "source_bulletin_date": "2026-11-29",
+        "tags": [
+            "sacrament",
+            "faith_formation"
+        ],
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "lr27confirm0114",
+        "title": "Grade 8 Confirmation Preparation",
+        "description": "Grade 8 Confirmation preparation is offered in two weekly options. Thursday sessions run from 7:00 to 8:30 p.m. at Sacred Heart, and Saturday sessions run from 9:30 to 11:00 a.m. at St. Joseph. Students may attend whichever option best suits their schedule.",
+        "family_of_parishes": "LaSalle River Canard Catholic Family of Parishes",
+        "date": "2027-01-14",
+        "start_time": "1900",
+        "end_time": "2030",
+        "church_id": "sacred-heart-lasalle",
+        "church_name": "Sacred Heart",
+        "location": "Sacred Heart Church",
+        "source_bulletin_link": "https://4e1jla.sites.ecatholic.com/bulletin",
+        "source_bulletin_date": "2026-11-29",
+        "tags": [
+            "sacrament",
+            "faith_formation"
+        ],
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "lr27confirm0116",
+        "title": "Grade 8 Confirmation Preparation",
+        "description": "Grade 8 Confirmation preparation is offered in two weekly options. Thursday sessions run from 7:00 to 8:30 p.m. at Sacred Heart, and Saturday sessions run from 9:30 to 11:00 a.m. at St. Joseph. Students may attend whichever option best suits their schedule.",
+        "family_of_parishes": "LaSalle River Canard Catholic Family of Parishes",
+        "date": "2027-01-16",
+        "start_time": "0930",
+        "end_time": "1100",
+        "church_id": "st-joseph-river-canard",
+        "church_name": "St. Joseph",
+        "location": "St. Joseph Church",
+        "source_bulletin_link": "https://4e1jla.sites.ecatholic.com/bulletin",
+        "source_bulletin_date": "2026-11-29",
+        "tags": [
+            "sacrament",
+            "faith_formation"
+        ],
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "lr26griefdec",
+        "title": "Surviving the Holidays GriefShare Workshop",
+        "description": "GriefShare offers “Surviving the Holidays” Saturday, December 5 from 9:30 a.m. to noon at St. John de Brebeuf Church. Contact Veronica at 519-324-6796 or costal30@hotmail.com to register.",
+        "family_of_parishes": "Erie Shores South Catholic Family of Parishes",
+        "date": "2026-12-05",
+        "start_time": "0930",
+        "end_time": "1200",
+        "church_id": "st-john-de-brebeuf-kingsville",
+        "church_name": "St. John de Brebeuf",
+        "location": "St. John de Brebeuf Church",
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/076/",
+        "source_bulletin_date": "2026-11-29",
+        "tags": [
+            "support",
+            "community"
+        ],
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "es26cwltea",
+        "title": "CWL Christmas Tea in Kingsville",
+        "description": "The Kingsville Catholic Women’s League Christmas Tea is Sunday, December 6 from 1:00 to 3:00 p.m. in the church hall. Everyone is welcome. Volunteers are also needed Saturday, December 5 at 10:00 a.m. to help prepare.",
+        "family_of_parishes": "Erie Shores South Catholic Family of Parishes",
+        "date": "2026-12-06",
+        "start_time": "1300",
+        "end_time": "1500",
+        "church_id": "st-john-de-brebeuf-kingsville",
+        "church_name": "St. John de Brebeuf",
+        "location": "Church Hall",
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/076/",
+        "source_bulletin_date": "2026-11-29",
+        "tags": [
+            "community",
+            "seasonal"
+        ],
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "es26cwlprep",
+        "title": "CWL Christmas Tea Preparation",
+        "description": "Volunteers are needed Saturday, December 5 at 10:00 a.m. to help prepare for the Kingsville Catholic Women’s League Christmas Tea.",
+        "family_of_parishes": "Erie Shores South Catholic Family of Parishes",
+        "date": "2026-12-05",
+        "start_time": "1000",
+        "end_time": null,
+        "church_id": "st-john-de-brebeuf-kingsville",
+        "church_name": "St. John de Brebeuf",
+        "location": "Church Hall",
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/076/",
+        "source_bulletin_date": "2026-11-29",
+        "tags": [
+            "volunteer",
+            "community"
+        ],
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "es26cwldinner",
+        "title": "CWL Leamington Christmas Dinner and Comedy Show",
+        "description": "The Catholic Women’s League of Leamington hosts a Christmas dinner and comedy show Friday, December 4. The bulletin does not list a time or venue. Religious calendars are also available for $5.",
+        "family_of_parishes": "Erie Shores South Catholic Family of Parishes",
+        "date": "2026-12-04",
+        "start_time": null,
+        "end_time": null,
+        "church_id": null,
+        "church_name": "Erie Shores South Catholic Family of Parishes",
+        "location": null,
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/076/",
+        "source_bulletin_date": "2026-11-29",
+        "tags": [
+            "community",
+            "seasonal"
+        ],
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "wh26bib1201",
+        "title": "Bible Study at Rosary Hall",
+        "description": "Bible study meets Tuesday, December 1 at 6:30 p.m. at Rosary Hall.",
+        "family_of_parishes": "Windsor Heritage Catholic Family of Parishes",
+        "date": "2026-12-01",
+        "start_time": "1830",
+        "end_time": null,
+        "church_id": null,
+        "church_name": "Windsor Heritage Catholic Family of Parishes",
+        "location": "Rosary Hall",
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/179/",
+        "source_bulletin_date": "2026-11-29",
+        "tags": [
+            "community"
+        ],
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "wh26rcia1202",
+        "title": "RCIA Classes at St. Angela",
+        "description": "RCIA classes meet Wednesday, December 2 at 6:30 p.m. at St. Angela.",
+        "family_of_parishes": "Windsor Heritage Catholic Family of Parishes",
+        "date": "2026-12-02",
+        "start_time": "1830",
+        "end_time": null,
+        "church_id": "st-angela-merici-windsor",
+        "church_name": "St. Angela Merici",
+        "location": "St. Angela",
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/179/",
+        "source_bulletin_date": "2026-11-29",
+        "tags": [
+            "community"
+        ],
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "wh26cup1203",
+        "title": "Cup of Faith Cafe at Rosary Hall",
+        "description": "The Cup of Faith Cafe meets Thursday, December 3 at 8:30 a.m. at Rosary Hall.",
+        "family_of_parishes": "Windsor Heritage Catholic Family of Parishes",
+        "date": "2026-12-03",
+        "start_time": "0830",
+        "end_time": null,
+        "church_id": null,
+        "church_name": "Windsor Heritage Catholic Family of Parishes",
+        "location": "Rosary Hall",
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/179/",
+        "source_bulletin_date": "2026-11-29",
+        "tags": [
+            "community"
+        ],
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "wh26spanish1203",
+        "title": "Spanish Mass at Assumption Church",
+        "description": "Spanish Mass is celebrated Thursday, December 3 at 7:30 p.m. at Assumption Church.",
+        "family_of_parishes": "Windsor Heritage Catholic Family of Parishes",
+        "date": "2026-12-03",
+        "start_time": "1930",
+        "end_time": null,
+        "church_id": "our-lady-of-the-assumption-windsor",
+        "church_name": "Assumption",
+        "location": "Assumption Church",
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/179/",
+        "source_bulletin_date": "2026-11-29",
+        "tags": [
+            "community"
+        ],
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "wh26volunteer1205a",
+        "title": "Volunteer Social at St. Angela",
+        "description": "A volunteer social is held Saturday, December 5 from 9:30 a.m. to 11:00 a.m. at St. Angela. All volunteers are welcome.",
+        "family_of_parishes": "Windsor Heritage Catholic Family of Parishes",
+        "date": "2026-12-05",
+        "start_time": "0930",
+        "end_time": "1100",
+        "church_id": "st-angela-merici-windsor",
+        "church_name": "St. Angela Merici",
+        "location": "St. Angela",
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/179/",
+        "source_bulletin_date": "2026-11-29",
+        "tags": [
+            "community"
+        ],
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "wh26volunteer1205b",
+        "title": "Volunteer Social at St. Alphonsus",
+        "description": "A volunteer social is held Saturday, December 5 from 12:00 p.m. to 1:30 p.m. at St. Alphonsus. All volunteers are welcome.",
+        "family_of_parishes": "Windsor Heritage Catholic Family of Parishes",
+        "date": "2026-12-05",
+        "start_time": "1200",
+        "end_time": "1330",
+        "church_id": "st-alphonsus-windsor",
+        "church_name": "St. Alphonsus",
+        "location": "St. Alphonsus",
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/179/",
+        "source_bulletin_date": "2026-11-29",
+        "tags": [
+            "community"
+        ],
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "wh26volunteer1205c",
+        "title": "Volunteer Social at Assumption",
+        "description": "A volunteer social is held Saturday, December 5 from 3:00 p.m. to 4:30 p.m. at Assumption. All volunteers are welcome.",
+        "family_of_parishes": "Windsor Heritage Catholic Family of Parishes",
+        "date": "2026-12-05",
+        "start_time": "1500",
+        "end_time": "1630",
+        "church_id": "our-lady-of-the-assumption-windsor",
+        "church_name": "Assumption",
+        "location": "Assumption",
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/179/",
+        "source_bulletin_date": "2026-11-29",
+        "tags": [
+            "community"
+        ],
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "wh26social1206",
+        "title": "Social at Assumption Church",
+        "description": "A social gathering will follow the 9:00 a.m. and 11:00 a.m. Masses Sunday, December 6 at Assumption Church.",
+        "family_of_parishes": "Windsor Heritage Catholic Family of Parishes",
+        "date": "2026-12-06",
+        "start_time": null,
+        "end_time": null,
+        "church_id": "our-lady-of-the-assumption-windsor",
+        "church_name": "Assumption",
+        "location": "Assumption Church",
+        "source_bulletin_link": "https://www.parishbulletins.com/bulletins/179/",
+        "source_bulletin_date": "2026-11-29",
+        "tags": [
+            "community"
+        ],
+        "extracted_at": "2026-11-30T19:30:00-05:00"
+    },
+    {
+        "id": "wl26recovery1208",
+        "title": "Catholic in Recovery Meeting",
+        "description": "Catholic in Recovery offers a confidential group for people seeking healing from addictions and unhealthy attachments. The next gathering is Tuesday, December 8 at 7:00 p.m. at Ste. Anne Parish.",
+        "family_of_parishes": "Windsor-Lake St. Clair Catholic Family of Parishes",
+        "date": "2026-12-08",
+        "start_time": "1900",
+        "end_time": null,
+        "church_id": "ste-anne-tecumseh",
+        "church_name": "Ste. Anne",
+        "location": "Ste. Anne Parish",
+        "tags": [
+            "community",
+            "faith_formation"
+        ],
+        "source_bulletin_link": "https://catholicfamily.ca/bulletin",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T20:00:00-05:00"
+    },
+    {
+        "id": "wl26conf1215",
+        "title": "Advent Confessions at Ste. Anne",
+        "date": "2026-12-15",
+        "start_time": null,
+        "end_time": null,
+        "church_id": "ste-anne-tecumseh",
+        "church_name": "Ste. Anne",
+        "family_of_parishes": "Windsor-Lake St. Clair Catholic Family of Parishes",
+        "location": "Ste. Anne Church",
+        "description": "Advent confessions are available Tuesday, December 15 at Ste. Anne Church from 9:00 a.m. to noon, 2:00 to 5:00 p.m., and 6:00 to 8:00 p.m.",
+        "tags": [
+            "liturgy",
+            "sacrament"
+        ],
+        "source_bulletin_link": "https://catholicfamily.ca/bulletin",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T20:00:00-05:00"
+    },
+    {
+        "id": "wl26conf1216",
+        "title": "Advent Confessions at Good Shepherd",
+        "date": "2026-12-16",
+        "start_time": null,
+        "end_time": null,
+        "church_id": "good-shepherd-tecumseh",
+        "church_name": "Good Shepherd",
+        "family_of_parishes": "Windsor-Lake St. Clair Catholic Family of Parishes",
+        "location": "Good Shepherd Parish",
+        "description": "Advent confessions are available Wednesday, December 16 at Good Shepherd Parish from 10:00 a.m. to noon and 3:00 to 6:00 p.m.",
+        "tags": [
+            "liturgy",
+            "sacrament"
+        ],
+        "source_bulletin_link": "https://catholicfamily.ca/bulletin",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T20:00:00-05:00"
+    },
+    {
+        "id": "wl26conf1217",
+        "title": "Advent Confessions at St. Simon & St. Jude",
+        "date": "2026-12-17",
+        "start_time": null,
+        "end_time": null,
+        "church_id": "st-simon-st-jude-belle-river",
+        "church_name": "St. Simon & St. Jude",
+        "family_of_parishes": "Windsor-Lake St. Clair Catholic Family of Parishes",
+        "location": "St. Simon & St. Jude Church",
+        "description": "Advent confessions are available Thursday, December 17 at St. Simon & St. Jude Church from 9:00 to 11:00 a.m. and 6:00 to 8:00 p.m.",
+        "tags": [
+            "liturgy",
+            "sacrament"
+        ],
+        "source_bulletin_link": "https://catholicfamily.ca/bulletin",
+        "source_bulletin_date": "2026-11-29",
+        "extracted_at": "2026-11-30T20:00:00-05:00"
     }
 ]
